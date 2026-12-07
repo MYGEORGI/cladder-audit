@@ -63,7 +63,8 @@ Pinned inputs (`inputs.json`):
 
 - `v0.1-review` (commit cc531bb): the files behind the submitted paper, shared anonymously for double-blind review.
 - `v1.0`: adds the revision for the reviewers (repairs list, prompt corruption test, single-model check, model evaluation); every result file of `v0.1-review` is unchanged.
+- `v1.1`: adds the CaLM overlap check (`calm_overlap.py`, `calm_overlap.json`); every result file of `v1.0` is unchanged.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Result files in `results/`: CC BY 4.0 (`LICENSE-DATA`). CLadder data and generator files are not redistributed; `fetch_cladder.py` downloads them under their own MIT licence.
+Code: MIT (`LICENSE`). Result files in `results/`: CC BY 4.0 (`LICENSE-DATA`). CLadder data and generator files are not redistributed; `fetch_cladder.py` downloads them under their own MIT licence. The CaLM files are not redistributed either; `fetch_cladder.py` downloads them under their Apache-2.0 licence.

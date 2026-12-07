@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "If you use these verdicts or the checking program, please cite the paper and release v1.0 of this repository."
+message: "If you use these verdicts or the checking program, please cite the paper and release v1.1 of this repository."
 title: "cladder-audit: per-task verdicts and checking program for the CLadder v1.5 audit"
 authors:
   - family-names: Georgi
     given-names: Mikhail
     affiliation: "Institute of Computer Technologies and Information Security, Southern Federal University"
     orcid: "https://orcid.org/0009-0009-5256-2922"
-version: "1.0"
+version: "1.1"
 license: MIT
 repository-code: "https://github.com/MYGEORGI/cladder-audit"
-date-released: "2026-11-23"
+date-released: "2026-12-07"
 preferred-citation:
   type: article
   authors:
