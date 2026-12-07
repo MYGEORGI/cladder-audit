@@ -1,4 +1,17 @@
 {
+ "calm": {
+  "dir": "calm",
+  "files": {
+   "calm_dataset/association/correlation/CORR-B_correlation_EN.json": "5afaed929bd915945f25c640e3d7632656f593f4a50a79022ebdcadddb4e475e",
+   "calm_dataset/association/explaining_away_effect/EAE-B_exp-away_EN.json": "2da176fbf859e0997dc1f6a254daf7b8d788f7842b21eb1016d084c6076abce5",
+   "calm_dataset_gt_label/association/correlation/CORR-B_correlation_EN.json": "44276ab9b3ac709f7e0172fa5d900355b0a1c7e89ce0e76ddcf0fc6db39fec4c",
+   "calm_dataset_gt_label/association/explaining_away_effect/EAE-B_exp-away_EN.json": "912a64fa4bc1ba9c67910ffa3acfff843177ce96666d1247a197abf51c9d100e"
+  },
+  "licence": "Apache-2.0",
+  "revision": "1c1e93a80c3f9b3250bd79faf4dee8f8bc3479dd",
+  "source": "https://github.com/OpenCausaLab/CaLM",
+  "url": "https://raw.githubusercontent.com/OpenCausaLab/CaLM/{rev}/{file}"
+ },
  "cladder": {
   "dir": "cladder",
   "files": {
